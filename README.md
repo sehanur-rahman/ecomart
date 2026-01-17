@@ -55,7 +55,7 @@ The user interface is designed using Tailwind CSS and DaisyUI to ensure a clean,
 Clone the repository, install dependencies, and run the development server:
 
 ```bash
-git clone <https://github.com/sehanur-rahman/ecomart>
+git clone https://github.com/sehanur-rahman/ecomart
 npm install
 npm run dev
 
