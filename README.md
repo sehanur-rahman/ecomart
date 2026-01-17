@@ -1,36 +1,61 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# 🌱 EcoMart – Eco-Friendly E-Commerce Application
 
-## Getting Started
+EcoMart is a simple and modern eco-friendly product showcase application built using Next.js 15/16 (App Router).  
+The project focuses on clean UI design, reusable components, mock authentication, and product listing using static JSON data.
 
-First, run the development server:
+---
+
+## Project Description
+
+EcoMart promotes sustainable and eco-friendly living by showcasing environmentally responsible products.  
+Users can browse products, view detailed product information, and use a mock login system to experience authentication flow.  
+The application is fully responsive and designed with a professional landing page layout.
+
+---
+
+## Setup & Installation
+
+Clone the repository, install dependencies, and run the development server:
 
 ```bash
+git clone <repository-link>
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## Route Summary
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Route | Description |
+|------|------------|
+| `/` | Landing page with hero slider and multiple sections |
+| `/login` | Mock login page |
+| `/items` | Public product listing page |
+| `/items/[id]` | Individual product details page |
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## Features & Technologies
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Built using **Next.js 15/16 (App Router)** and **React**
+- Styled with **Tailwind CSS** and **DaisyUI**
+- Hero section implemented using **Swiper.js carousel**
+- Seven structured landing page sections (excluding navbar and footer)
+- Product listing fetched from static **JSON data**
+- Dynamic product details page using route parameters
+- Mock authentication using hardcoded credentials stored in cookies
+- Active navigation link highlighting
+- Featured products section on the landing page
+- Customer reviews section with marquee animation
+- Newsletter / community subscription section
+- Fully responsive layout for all screen sizes
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## Brief Explanation of Features
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+The landing page introduces EcoMart with a hero carousel, eco-friendly benefits, featured products, customer reviews, pricing information, and a community call-to-action.  
+A mock authentication system is implemented using hardcoded credentials and browser cookies to simulate login behavior.  
+Products are displayed in a responsive grid layout and each product has a dedicated details page accessed through dynamic routing.  
+The user interface is designed using Tailwind CSS and DaisyUI to ensure a clean, modern, and professional appearance.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.

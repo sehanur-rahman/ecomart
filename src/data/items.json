@@ -1,0 +1,116 @@
+[
+    {
+        "id": 1,
+        "name": "Bamboo Toothbrush",
+        "description": "This bamboo toothbrush is made from sustainably harvested bamboo and features soft, BPA-free bristles. It is a perfect eco-friendly alternative to plastic toothbrushes, helping reduce plastic waste while maintaining excellent oral hygiene. Ideal for daily use and fully biodegradable.",
+        "price": 3.5,
+        "image": "https://i.ibb.co/Vc5swSW3/download-4.jpg"
+    },
+    {
+        "id": 2,
+        "name": "Reusable Water Bottle",
+        "description": "A premium stainless steel reusable water bottle designed to keep beverages hot or cold for hours. This bottle helps eliminate single-use plastic bottles and supports a sustainable lifestyle. Durable, leak-proof, and perfect for travel, gym, or daily use.",
+        "price": 12,
+        "image": "https://i.ibb.co/FL6C56S0/Podium-Background-Design.jpg"
+    },
+    {
+        "id": 3,
+        "name": "Cloth Shopping Bag",
+        "description": "This reusable cloth shopping bag is made from high-quality cotton fabric and designed to replace plastic shopping bags. Strong, washable, and foldable, it is ideal for grocery shopping and everyday errands while promoting an eco-conscious lifestyle.",
+        "price": 5,
+        "image": "https://i.ibb.co/8n4ZtCGk/Eco-friendly-bag-design-featuring-green-foliage-and-a-shadowy-backdrop.jpg"
+    },
+    {
+        "id": 4,
+        "name": "Biodegradable Plates",
+        "description": "Eco-friendly disposable plates made from natural plant fibers. These plates are fully biodegradable and compostable, making them perfect for parties, events, and outdoor use without harming the environment.",
+        "price": 8,
+        "image": "https://i.ibb.co/8Dz2Bsk8/Eco-Friendly-Disposable-Palm-Leaf-Plates-Cutlery-10-Inch-Biodegradable-Dinnerware-for-Parties.jpg"
+    },
+    {
+        "id": 5,
+        "name": "Solar Powered Lamp",
+        "description": "This solar-powered lamp charges during the day using sunlight and provides energy-efficient lighting at night. It is ideal for outdoor use, camping, or emergency situations while reducing electricity consumption.",
+        "price": 18,
+        "image": "https://i.ibb.co/84G46dLV/1600-W-Commercial-Solar-Street-Lights-Outdoor-Waterproof-160000-LM-Dusk-to-Dawn.jpg"
+    },
+    {
+        "id": 6,
+        "name": "Eco Laundry Detergent",
+        "description": "A plant-based laundry detergent that effectively cleans clothes without harsh chemicals. Safe for sensitive skin and environmentally friendly, it helps reduce water pollution and supports a greener home.",
+        "price": 10,
+        "image": "https://i.ibb.co/n8gXgLZd/Koala-Eco-USA.jpg"
+    },
+    {
+        "id": 7,
+        "name": "Wooden Cutlery Set",
+        "description": "Reusable wooden cutlery set crafted from natural wood. Lightweight, durable, and biodegradable, this set is perfect for travel, picnics, and reducing plastic utensil waste.",
+        "price": 6,
+        "image": "https://i.ibb.co/7xSKTYY4/download-5.jpg"
+    },
+    {
+        "id": 8,
+        "name": "Organic Cotton Towels",
+        "description": "Soft and absorbent towels made from 100% organic cotton. Produced without harmful chemicals, these towels are gentle on the skin and environmentally responsible.",
+        "price": 15,
+        "image": "https://i.ibb.co/HZx7fRv/download-6.jpg"
+    },
+    {
+        "id": 9,
+        "name": "Reusable Coffee Cup",
+        "description": "An insulated reusable coffee cup designed to replace disposable cups. Keeps beverages warm and reduces waste, making it ideal for daily commutes and coffee lovers.",
+        "price": 9,
+        "image": "https://i.ibb.co/4Z1bqbvT/Get-a-free-editable-png-mockup-of-a-disposable-coffee-cup.jpg"
+    },
+    {
+        "id": 10,
+        "name": "Compost Bin",
+        "description": "A compact kitchen compost bin designed to collect organic waste efficiently. Helps reduce landfill waste by encouraging composting at home and promoting sustainable waste management.",
+        "price": 22,
+        "image": "https://i.ibb.co/LD1SpxNf/Astrik-Compost-Bin-Avocado-by-The-Kitchn.jpg"
+    },
+    {
+        "id": 11,
+        "name": "Eco Yoga Mat",
+        "description": "A non-toxic yoga mat made from natural rubber and eco-friendly materials. Provides excellent grip and comfort while supporting a sustainable fitness lifestyle.",
+        "price": 25,
+        "image": "https://i.ibb.co/jkDVZsrx/Handwoven-Organic-Cotton-Yoga-Mat-Non-Slip-Plant-Dyed-2x6-ft.jpg"
+    },
+    {
+        "id": 12,
+        "name": "Natural Beeswax Wraps",
+        "description": "Reusable food wraps made from organic cotton coated with natural beeswax. A great alternative to plastic wrap, keeping food fresh while reducing plastic waste.",
+        "price": 7,
+        "image": "https://i.ibb.co/FdzQnT5/Eco-Beeswax-Food-Wrap-Set-Reusable-Honeycomb-Pattern-Set-of-3.jpg"
+    },
+    {
+        "id": 13,
+        "name": "Energy Saving LED Bulb",
+        "description": "High-efficiency LED bulb that consumes less electricity while providing bright lighting. Designed to last longer and reduce energy costs, supporting a sustainable household.",
+        "price": 4,
+        "image": "https://i.ibb.co/V6dqckM/Discover-the-Latest-Energy-Efficiency-Trends.jpg"
+    },
+    {
+        "id": 14,
+        "name": "Recycled Paper Notebook",
+        "description": "Notebook made from 100% recycled paper, perfect for daily notes, journaling, or office use. Supports recycling efforts and reduces deforestation.",
+        "price": 3,
+        "image": "https://i.ibb.co/bMn7Fp8L/download-7.jpg"
+    },
+    
+    {
+        "id": 15,
+        "name": "Reusable Food Containers",
+        "description": "Durable and reusable food storage containers made from BPA-free materials. Ideal for meal prep, leftovers, and reducing single-use plastic packaging.",
+        "price": 14,
+        "image": "https://i.ibb.co/QFCRKXN0/Biodegradable-Food-Grade-Rectangular-Paper-Bowl-Ecofriendly-Kraft-Rectangular-Paper-Bowl.jpg"
+    },
+
+    {
+        "id": 16,
+        "name": "Eco Cleaning Spray",
+        "description": "Eco-friendly cleaning spray made from natural ingredients that effectively cleans surfaces without harmful chemicals. Safe for home and the environment, promoting a healthier living space.",
+        "price": 6,
+        "image": "https://i.ibb.co/bRNKJC5k/DIY-Natural-All-Purpose-Cleaner-Recipe.jpg"
+    }
+]
