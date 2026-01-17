@@ -13,17 +13,6 @@ The application is fully responsive and designed with a professional landing pag
 
 ---
 
-## Setup & Installation
-
-Clone the repository, install dependencies, and run the development server:
-
-```bash
-git clone <repository-link>
-npm install
-npm run dev
-
----
-
 ## Route Summary
 
 | Route | Description |
@@ -58,4 +47,16 @@ The landing page introduces EcoMart with a hero carousel, eco-friendly benefits,
 A mock authentication system is implemented using hardcoded credentials and browser cookies to simulate login behavior.  
 Products are displayed in a responsive grid layout and each product has a dedicated details page accessed through dynamic routing.  
 The user interface is designed using Tailwind CSS and DaisyUI to ensure a clean, modern, and professional appearance.
+
+---
+
+## Setup & Installation
+
+Clone the repository, install dependencies, and run the development server:
+
+```bash
+git clone <https://github.com/sehanur-rahman/ecomart>
+npm install
+npm run dev
+
 
